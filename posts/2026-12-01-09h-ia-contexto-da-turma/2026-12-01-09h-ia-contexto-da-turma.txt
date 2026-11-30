@@ -1,0 +1,29 @@
+“Pedi uma atividade pro 7º ano. Veio uma coisa que servia pra qualquer escola do Brasil.” Como fazer a IA criar atividades para a sua turma de verdade ✦
+
+📚 Série "IA na rotina" · nº 01
+
+Escrevi só: "faça uma atividade sobre ecossistemas para o 7º ano". Veio texto longo, palavra difícil, nada do cerrado e nada do que a turma já tinha visto.
+
+A IA não errou. Eu é que não contei nada para ela.
+
+Compare:
+❌ "Faça uma atividade sobre ecossistemas para o 7º ano."
+✅ "Ciências, 7º ano, rede estadual de MG. Turma de 32, metade lê com dificuldade. Aula de 50 min. Atividade em dupla sobre o cerrado, 5 perguntas curtas."
+
+Os 5 itens que eu conto antes de pedir qualquer coisa:
+1. Quem eu sou: disciplina, ano e rede.
+2. Como é a turma: tamanho, leitura, quem precisa de apoio.
+3. O que eles já sabem: o conteúdo da aula anterior.
+4. Quanto tempo eu tenho: 50 min, uma aula, para casa.
+5. Como quero receber: dupla, 5 perguntas, com gabarito.
+
+Com isso, a primeira resposta já sai perto do que eu uso. Eu ajusto um detalhe, não refaço tudo. Deixo o contexto de cada turma salvo e colo no começo da conversa (no ChatGPT, guardo nas instruções do projeto).
+
+E você, já recebeu da IA uma atividade que não servia pra nada? Eu já.
+
+📌 Salve para usar no próximo planejamento.
+📤 Manda para a colega que diz que a IA só dá resposta genérica.
+🎁 Comente CONTEXTO e receba 5 contextos prontos para colar na IA no Direct.
+
+Como este post foi feito: texto e arte com apoio de IA (Claude), revisados por mim; foto própria, sem imagem gerada por IA.
+© Prof. Tati, com apoio de IA (Claude). Proibido copiar sem créditos. Conteúdo autoral de @proftatiaraujo: proibida a reprodução, o repasse ou a revenda sem autorização.
