@@ -24,7 +24,7 @@ TOPO_TAG = 100         # faixa da etiqueta de cima (pode ter letra pequena)
 LETRA_MIN = 18         # palavras de texto corrido abaixo disso (px): não dá para ler no celular (✗)
 LETRA_AVISO = 22       # entre 18 e 22 px: lê, mas no limite (⚠)
 PALAVRAS_MAX = 70      # acima disso o slide está lotado
-CAPA_MAX = 14          # palavras no título da capa
+CAPA_MAX = 10          # palavras no título da capa (regra de 02/12: gancho com até 10 palavras)
 PALAVRAS_BRINDE = {"CONTEXTO", "PROMPTS", "FICHA", "DESAFIO"}
 
 
@@ -196,10 +196,11 @@ def revisar(pasta):
         linhas.append(f"{sim} Legenda: {t}")
         erros += nivel == "erro"
     if palavra and palavra not in textos_ultimo.upper() and "COMENTE" not in textos_ultimo.upper():
-        linhas.append(f"⚠ Último slide: não achei o \"Comente {palavra}\" no slide (só na legenda)")
+        linhas.append(f"✗ Último slide: falta o \"Comente {palavra}\" no próprio slide (regra de 02/12)")
+        erros += 1
     linhas += ["", f"**Resultado: {len(slides) and (len(slides) - marcas.count('✗'))} de {len(slides)} slides ok; "
                + ("pode ir para a Tati.**" if erros == 0 else f"{erros} item(ns) para refazer.**"),
-               "", "Falta conferir à mão: automação da palavra do brinde ligada no Hypello; capa e 1ª linha da legenda com posição da Tati (regra 24/11, ver claude/posicionamento-carrosseis.md)."]
+               "", "Falta conferir à mão: automação da palavra do brinde ligada no Hypello; capa e 1ª linha da legenda com posição da Tati (regra 24/11, ver claude/posicionamento-carrosseis.md); slide 2 é um segundo gancho curto, não o início da aula (regra 02/12)."]
     open(os.path.join(pasta, "revisao.md"), "w", encoding="utf-8").write("\n".join(linhas) + "\n")
     if slides:
         miniaturas(slides, f"/tmp/revisao-{nome}.jpg", marcas)
