@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>enviar</title></head><body>
+<p id="s">carregando...</p>
+<script>
+const nome = new URLSearchParams(location.search).get('f');
+fetch(nome).then(r => r.blob()).then(b => {
+  window.opener.postMessage({tipo: 'img-frase', nome: nome, blob: b}, 'https://www.instagram.com');
+  document.getElementById('s').textContent = 'enviado ' + nome + ' (' + b.size + ')';
+}).catch(e => { document.getElementById('s').textContent = 'erro ' + e; });
+</script>
+</body></html>
